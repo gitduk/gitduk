@@ -11,38 +11,38 @@ I'm currently learning Rust.
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-0%20secs-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-33-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-32-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 465.6 kB Used in GitHub's Storage 
+> 📦 466.0 kB Used in GitHub's Storage 
  > 
-> 🏆 1,821 Contributions in the Year 2026
+> 🏆 1,827 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
 > 📜 28 Public Repositories 
  > 
-> 🔑 22 Private Repositories 
+> 🔑 23 Private Repositories 
  > 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                557 commits         █████░░░░░░░░░░░░░░░░░░░░   21.56 % 
-🌆 Daytime                1158 commits        ███████████░░░░░░░░░░░░░░   44.81 % 
-🌃 Evening                662 commits         ██████░░░░░░░░░░░░░░░░░░░   25.62 % 
-🌙 Night                  207 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.01 % 
+🌞 Morning                568 commits         █████░░░░░░░░░░░░░░░░░░░░   21.38 % 
+🌆 Daytime                1163 commits        ███████████░░░░░░░░░░░░░░   43.77 % 
+🌃 Evening                692 commits         ███████░░░░░░░░░░░░░░░░░░   26.04 % 
+🌙 Night                  234 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.81 % 
 ```
-📅 **I'm Most Productive on Friday** 
+📅 **I'm Most Productive on Tuesday** 
 
 ```text
-Monday                   378 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.63 % 
-Tuesday                  430 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.64 % 
-Wednesday                430 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.64 % 
-Thursday                 412 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.94 % 
-Friday                   438 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.95 % 
-Saturday                 246 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.52 % 
-Sunday                   250 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.67 % 
+Monday                   411 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.47 % 
+Tuesday                  467 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.58 % 
+Wednesday                430 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.18 % 
+Thursday                 412 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.51 % 
+Friday                   438 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.48 % 
+Saturday                 246 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.26 % 
+Sunday                   253 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.52 % 
 ```
 
 
@@ -73,17 +73,17 @@ No AI Coding Activity Tracked This Week
 **I Mostly Code in Rust** 
 
 ```text
-Rust                     20 repos            ████████████░░░░░░░░░░░░░   46.51 % 
-Python                   8 repos             █████░░░░░░░░░░░░░░░░░░░░   18.60 % 
-JavaScript               5 repos             ███░░░░░░░░░░░░░░░░░░░░░░   11.63 % 
-Lua                      1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.33 % 
-Just                     1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.33 % 
+Rust                     21 repos            ████████████░░░░░░░░░░░░░   47.73 % 
+Python                   8 repos             █████░░░░░░░░░░░░░░░░░░░░   18.18 % 
+JavaScript               5 repos             ███░░░░░░░░░░░░░░░░░░░░░░   11.36 % 
+Lua                      1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.27 % 
+Just                     1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.27 % 
 ```
 
 
 
 
- Last Updated on 30/11/2026 00:41:16 UTC
+ Last Updated on 01/12/2026 08:45:04 UTC
 <!--END_SECTION:waka-->
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=gitduk&layout=compact&hide=css,html)
